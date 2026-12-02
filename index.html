@@ -19,8 +19,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/foodjoyApartments.css">
-    <script src="js/site.js" defer></script>
+    <link rel="stylesheet" href="css/foodjoyApartments.css?v=4">
+    <script src="js/site.js?v=4" defer></script>
+    <script src="js/active-nav.js?v=4" defer></script>
 </head>
 
 <body>
@@ -43,7 +44,7 @@
                 <li><a href="#photos">Photos</a></li>
                 <li><a href="#location">Location</a></li>
             </ul>
-            <a class="btn btn--primary btn--small" href="#reserve">Check availability</a>
+            <a class="btn btn--primary btn--small" href="#booking-form">Check availability</a>
         </nav>
     </div>
 </header>
@@ -55,7 +56,7 @@
         <div class="container hero__inner">
             <div class="hero__text">
                 <h1>Quiet apartments in Ohrid, with a sourdough bakery in the building.</h1>
-                <p class="lead">700 m from the city centre and 1 km from the lake. Room for families, groups and business travellers, with free private parking and high-speed Wi&#8209;Fi.</p>
+                <p class="lead">700 m from the city centre and 1.3 km from the lake. Room for families, groups and business travellers, with free private parking and high-speed Wi&#8209;Fi.</p>
                 <div class="actions" data-hero-actions>
                     <a class="btn btn--primary" href="#reserve">Check availability</a>
                     <a class="btn btn--ghost" href="#apartments">See the apartments</a>
@@ -81,7 +82,7 @@
                     <span class="walk__place">City centre, restaurants and shops, about 8 minutes</span>
                 </li>
                 <li style="--at: 1; --gap: 0.3">
-                    <span class="walk__dist">1 km</span>
+                    <span class="walk__dist">1.3 km</span>
                     <span class="walk__place">Lake Ohrid</span>
                 </li>
             </ol>
@@ -236,6 +237,15 @@
     <!-- RESERVE + LOCATION -->
     <section class="reserve" id="reserve" aria-labelledby="reserve-title">
         <div class="container reserve__inner">
+            <aside class="reserve__map" aria-labelledby="where-title" id="location">
+                <h2 id="where-title" class="reserve__where">Where we are</h2>
+                <p>A quiet area, 700 m from Ohrid city centre and 1 km from the lake.</p>
+                <div class="map-frame">
+                    <iframe title="Map showing Foodjoy Apartments in Ohrid" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187.8366747281134!2d20.800198342650756!3d41.12608145223456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1350dd0029635473%3A0x5c41548fe82dff78!2sfoodjoy_ves!5e0!3m2!1sen!2smk!4v1771628207002!5m2!1sen!2smk" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
+                <ul class="contact-list">
+                </ul>
+            </aside>
             <div class="reserve__form">
                 <h2 id="reserve-title">Request a reservation</h2>
                 <p class="reserve__intro">Tell us your dates and we’ll email you to confirm availability. This is a request, not a booking, so nothing is charged.</p>
@@ -296,16 +306,6 @@
                 </form>
             </div>
 
-            <aside class="reserve__map" aria-labelledby="where-title" id="location">
-                <h2 id="where-title" class="reserve__where">Where we are</h2>
-                <p>A quiet area, 700 m from Ohrid city centre and 1 km from the lake.</p>
-                <div class="map-frame">
-                    <iframe title="Map showing Foodjoy Apartments in Ohrid" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187.8366747281134!2d20.800198342650756!3d41.12608145223456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1350dd0029635473%3A0x5c41548fe82dff78!2sfoodjoy_ves!5e0!3m2!1sen!2smk!4v1771628207002!5m2!1sen!2smk" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-                </div>
-                <ul class="contact-list">
-                    <li><a class="link-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.126081,20.800198" rel="noopener">Get directions in Google Maps</a></li>
-                </ul>
-            </aside>
         </div>
     </section>
 

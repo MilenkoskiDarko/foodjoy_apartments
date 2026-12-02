@@ -120,6 +120,7 @@ a:hover { color: var(--crust-dark); text-decoration-thickness: 2px; }
     border-radius: var(--radius);
     font: 600 1rem/1.2 var(--font-body);
     text-decoration: none;
+    white-space: nowrap;
     cursor: pointer;
     transition: background-color .2s, color .2s, border-color .2s;
 }
@@ -172,12 +173,15 @@ a:hover { color: var(--crust-dark); text-decoration-thickness: 2px; }
 .site-nav { display: flex; align-items: center; gap: 2rem; }
 .site-nav ul { display: flex; gap: 1.75rem; list-style: none; margin: 0; padding: 0; }
 .site-nav ul a {
+    position: relative;
     color: var(--rye);
     text-decoration: none;
     font-weight: 500;
     padding: 0.5rem 0;
 }
-.site-nav ul a:hover { color: var(--crust); text-decoration: underline; }
+.site-nav ul a:hover { color: var(--crust); }
+
+
 
 .menu-toggle {
     display: none;
@@ -578,9 +582,8 @@ body.has-lightbox { overflow: hidden; }
     .site-nav ul { gap: 1.25rem; }
 }
 
-@media (max-width: 900px) {
-    :root { --header-h: 64px; }
-
+/* Menu collapses into a dropdown below 1100px (5 links + button no longer fit in one row) */
+@media (max-width: 1100px) {
     .menu-toggle { display: inline-flex; align-items: center; }
 
     .site-nav {
@@ -597,6 +600,11 @@ body.has-lightbox { overflow: hidden; }
     .site-nav.is-open { display: flex; }
     .site-nav ul { flex-direction: column; gap: 0; }
     .site-nav ul a { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--crumb); }
+}
+
+@media (max-width: 900px) {
+    :root { --header-h: 64px; }
+
 
     .hero__inner,
     .apt,
@@ -662,4 +670,27 @@ body.has-lightbox { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* ==========================================================================
+   Current section in the menu (set by js/active-nav.js)
+   Keep this block at the very end of the file so it wins.
+   ========================================================================== */
+
+.site-nav ul { gap: 0.4rem; }
+.site-nav ul a {
+    display: inline-block;
+    padding: 0.45rem 0.95rem;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background-color .2s, color .2s;
+}
+.site-nav ul a::after { display: none; }              /* removes any older underline indicator */
+.site-nav ul a:hover { background: #E9DCC6; color: #2A1F17; text-decoration: none; }
+.site-nav ul a.is-active,
+.site-nav ul a.is-active:hover { background: #7A3E1D; color: #FBF7F0; }
+
+@media (max-width: 1100px) {
+    .site-nav ul { gap: 0.25rem; }
+    .site-nav ul a { display: block; padding: 0.8rem 0.95rem; border-radius: 4px; border-bottom: 0; }
 }
