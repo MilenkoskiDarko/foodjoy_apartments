@@ -1,88 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Foodjoy Apartments, Ohrid | Two apartments in a sourdough bakery building</title>
-    <meta name="description" content="Foodjoy Apartments in Ohrid: two spacious apartments 700 m from the city centre and 1 km from the lake, in the same building as Foodjoy artisan sourdough bakery.">
-    <meta name="theme-color" content="#F5ECDD">
+    <meta name="description" content="Foodjoy Apartments in Ohrid: two spacious apartments 700 m from the city centre and 1.3 km from the lake, in the same building as Foodjoy artisan sourdough bakery.">
+    <meta name="theme-color" content="#F6EFE3">
+    <meta name="color-scheme" content="light">
 
+    <!-- Link previews and language links need full URLs. When the site has a domain, change these to
+         https://your-domain/photos/building-front-1280.jpg, https://your-domain/ and https://your-domain/mk.html -->
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="alternate" hreflang="mk" href="mk.html">
+    <link rel="alternate" hreflang="x-default" href="index.html">
     <meta property="og:title" content="Foodjoy Apartments, Ohrid">
-    <meta property="og:description" content="Two spacious apartments 700 m from the city centre and 1 km from the lake, in the same building as Foodjoy sourdough bakery.">
-    <meta property="og:image" content="apartment_photos/IMG_6182.jpeg">
+    <meta property="og:description" content="Two spacious apartments 700 m from the city centre and 1.3 km from the lake, in the same building as Foodjoy sourdough bakery.">
+    <meta property="og:image" content="photos/building-front-1280.jpg">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:locale:alternate" content="mk_MK">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="icon" href="apartment_photos/IMG_8121.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+    <!-- Runs before the first paint: switches on motion states, with a safety net if the main script never arrives -->
+    <script>
+        (function (h) {
+            h.classList.replace("no-js", "js");
+            setTimeout(function () { if (!h.classList.contains("motion-ready")) h.classList.replace("js", "no-js"); }, 4000);
+        })(document.documentElement);
+    </script>
 
-    <link rel="stylesheet" href="css/foodjoyApartments.css?v=4">
-    <script src="js/site.js?v=4" defer></script>
-    <script src="js/active-nav.js?v=4" defer></script>
+    <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "Foodjoy Apartments",
+        "description": "Two apartments in Ohrid, 700 m from the city centre and 1.3 km from the lake, in the same building as Foodjoy artisan sourdough bakery.",
+        "image": "photos/building-front-1280.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ohrid", "addressCountry": "MK" },
+        "geo": { "@type": "GeoCoordinates", "latitude": 41.126081, "longitude": 20.800198 },
+        "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Free private parking", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "High-speed Wi-Fi", "value": true }
+        ],
+        "sameAs": ["https://www.instagram.com/foodjoy_ves/"]
+    }
+    </script>
 </head>
 
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header" id="top">
-    <div class="container site-header__inner">
-        <a class="brand" href="#top" aria-label="Foodjoy Apartments, back to top">
-            <img src="apartment_photos/IMG_8121.png" alt="" width="44" height="44">
-            <span>Foodjoy Apartments</span>
+<header class="header" data-header>
+    <div class="header__inner">
+        <a class="brand" href="#home" aria-label="Foodjoy Apartments, home">
+            <img src="icons/logo-rye.png" alt="" width="40" height="40">
+            <span class="brand__name"><span>Foodjoy</span> <span>Apartments</span></span>
         </a>
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-
-        <nav class="site-nav" id="site-nav" aria-label="Main">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#apartments">Apartments</a></li>
-                <li><a href="#bakery">The bakery</a></li>
-                <li><a href="#photos">Photos</a></li>
-                <li><a href="#location">Location</a></li>
-            </ul>
-            <a class="btn btn--primary btn--small" href="#booking-form">Check availability</a>
+        <nav class="nav" id="site-nav" aria-label="Main" data-nav>
+            <div class="nav__lists">
+                <ul class="nav__list" data-nav-list>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#apartments">Apartments</a></li>
+                    <li><a href="#bakery">The bakery</a></li>
+                    <li><a href="#location">Location</a></li>
+                </ul>
+            </div>
+            <a class="btn btn--primary btn--sm nav__cta" href="#reserve">Request dates</a>
         </nav>
+
+        <div class="lang" role="group" aria-label="Language" data-current="en">
+            <span class="lang__pill" aria-hidden="true"></span>
+            <a class="lang__opt" href="mk.html" hreflang="mk" lang="mk" data-lang-link><span aria-hidden="true">MK</span><span class="visually-hidden">Македонски</span></a>
+            <span class="lang__opt" aria-current="true"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></span>
+        </div>
+
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+            <span class="menu-btn__icon" aria-hidden="true"><span></span><span></span></span>
+            <span class="menu-btn__label">Menu</span>
+        </button>
     </div>
+    <div class="header__progress" aria-hidden="true"><span data-progress></span></div>
 </header>
 
 <main id="main">
 
     <!-- HERO -->
-    <section class="hero" id="home">
-        <div class="container hero__inner">
-            <div class="hero__text">
-                <h1>Quiet apartments in Ohrid, with a sourdough bakery in the building.</h1>
-                <p class="lead">700 m from the city centre and 1.3 km from the lake. Room for families, groups and business travellers, with free private parking and high-speed Wi&#8209;Fi.</p>
-                <div class="actions" data-hero-actions>
-                    <a class="btn btn--primary" href="#reserve">Check availability</a>
-                    <a class="btn btn--ghost" href="#apartments">See the apartments</a>
-                </div>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__media reveal-unveil animate-on-scroll">
+            <div class="hero__frame">
+                <img src="photos/building-front-1280.jpg"
+                     srcset="photos/building-front-640.jpg 640w, photos/building-front-1280.jpg 1280w"
+                     sizes="(min-width: 64rem) 50vw, 100vw"
+                     alt="The Foodjoy building, with its balcony and stone courtyard"
+                     width="1280" height="1707" fetchpriority="high" decoding="async" data-parallax="hero">
             </div>
-            <figure class="hero__media">
-                <img src="apartment_photos/IMG_6182.jpeg" alt="Living room of the Sourdough Suite" width="1200" height="1500" fetchpriority="high">
-            </figure>
+        </div>
+        <div class="hero__text">
+            <h1 id="hero-title" data-word-reveal>Quiet apartments in Ohrid, with a sourdough bakery in the building.</h1>
+            <p class="hero__lead reveal animate-on-scroll" style="--d: .55s">700 m from the city centre and 1.3 km from the lake. Room for families, groups and business travellers, with free private parking and high-speed Wi&#8209;Fi.</p>
+            <div class="hero__actions reveal animate-on-scroll" style="--d: .7s" data-hero-actions>
+                <a class="btn btn--primary" href="#reserve">Request dates</a>
+                <a class="btn btn--ghost" href="#apartments">See the apartments
+                    <svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg>
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- WALKING DISTANCES (proportional: 0 m, 700 m, 1000 m) -->
-    <section class="walk" aria-labelledby="walk-title">
-        <div class="container">
-            <h2 class="walk__title" id="walk-title">On foot from the front door</h2>
-            <ol class="walk__line">
-                <li style="--at: 0; --gap: 0">
-                    <span class="walk__dist">0 m</span>
+    <!-- THE WALK: stops sit in proportion to real distance (0 m, 700 m, 1.3 km) -->
+    <section class="walk" aria-labelledby="walk-title" data-nav-section="home">
+        <div class="walk__inner">
+            <h2 class="walk__title reveal animate-on-scroll" id="walk-title">On foot from the front door</h2>
+            <ol class="walk__line animate-on-scroll" data-walk>
+                <li style="--at: 0">
+                    <span class="walk__dist"><span data-count="0">0</span>&nbsp;m</span>
                     <span class="walk__place">Foodjoy Bakery, in the same building</span>
                 </li>
-                <li style="--at: 0.7; --gap: 0.7">
-                    <span class="walk__dist">700 m</span>
-                    <span class="walk__place">City centre, restaurants and shops, about 8 minutes</span>
+                <li style="--at: 0.538">
+                    <span class="walk__dist"><span data-count="700">700</span>&nbsp;m</span>
+                    <span class="walk__place">City centre, restaurants, coffee shops and shops, about 8 minutes</span>
                 </li>
-                <li style="--at: 1; --gap: 0.3">
-                    <span class="walk__dist">1.3 km</span>
+                <li style="--at: 1">
+                    <span class="walk__dist"><span data-count="1.3" data-decimals="1">1.3</span>&nbsp;km</span>
                     <span class="walk__place">Lake Ohrid</span>
                 </li>
             </ol>
@@ -90,166 +138,134 @@
     </section>
 
     <!-- APARTMENTS -->
-    <section class="section" id="apartments" aria-labelledby="apartments-title">
+    <section class="section apartments" id="apartments" aria-labelledby="apartments-title">
         <div class="container">
-            <header class="section__head">
-                <h2 id="apartments-title">Two apartments, one quiet building</h2>
-                <p>Each has its own fully equipped kitchen and bathroom. Guests in both get high-speed Wi&#8209;Fi and free private parking.</p>
+            <header class="section-head">
+                <h2 id="apartments-title" data-word-reveal>Two apartments, one quiet building</h2>
+                <p class="reveal animate-on-scroll" style="--d: .25s">Each has its own fully equipped kitchen and bathroom. Guests in both get high-speed Wi&#8209;Fi and free private parking.</p>
             </header>
 
+            <!-- The Sourdough Suite -->
             <article class="apt" id="sourdough-suite" aria-labelledby="suite-title">
-                <button class="apt__media" type="button" data-open-set="suite" aria-label="Open photos of the Sourdough Suite">
-                    <img src="apartment_photos/IMG_6169.jpeg" alt="" loading="lazy" width="1200" height="900">
-                    <span class="apt__count">See 4 photos</span>
-                </button>
+                <div class="apt__gallery">
+                    <div class="carousel carousel--suite reveal-unveil animate-on-scroll" data-carousel>
+                        <ul class="carousel__track" tabindex="0" aria-label="Photos of the Sourdough Suite, scroll sideways" data-track>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-living-room-1280.jpg" data-caption="Living room"><img src="photos/suite-living-room-640.jpg" srcset="photos/suite-living-room-640.jpg 640w, photos/suite-living-room-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite living room" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-living-to-kitchen-1280.jpg" data-caption="Living room, open to the kitchen"><img src="photos/suite-living-to-kitchen-640.jpg" srcset="photos/suite-living-to-kitchen-640.jpg 640w, photos/suite-living-to-kitchen-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite living room, open to the kitchen" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-kitchen-dining-1280.jpg" data-caption="Kitchen and dining table"><img src="photos/suite-kitchen-dining-640.jpg" srcset="photos/suite-kitchen-dining-640.jpg 640w, photos/suite-kitchen-dining-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite kitchen and dining table" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-main-bedroom-1280.jpg" data-caption="Main bedroom"><img src="photos/suite-main-bedroom-640.jpg" srcset="photos/suite-main-bedroom-640.jpg 640w, photos/suite-main-bedroom-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite main bedroom" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-main-bedroom-2-1280.jpg" data-caption="Main bedroom, another view"><img src="photos/suite-main-bedroom-2-640.jpg" srcset="photos/suite-main-bedroom-2-640.jpg 640w, photos/suite-main-bedroom-2-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite main bedroom, another view" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-second-bedroom-1280.jpg" data-caption="Second bedroom"><img src="photos/suite-second-bedroom-640.jpg" srcset="photos/suite-second-bedroom-640.jpg 640w, photos/suite-second-bedroom-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite second bedroom" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="suite" data-full="photos/suite-bathroom-1280.jpg" data-caption="Bathroom"><img src="photos/suite-bathroom-640.jpg" srcset="photos/suite-bathroom-640.jpg 640w, photos/suite-bathroom-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Sourdough Suite bathroom" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                        </ul>
+                        <div class="carousel__progress" aria-hidden="true"><span data-bar></span></div>
+                        <div class="carousel__bar">
+                            <p class="carousel__status"><span class="carousel__count"><span data-current>1</span> / 7</span> <span class="carousel__caption" data-caption>Living room</span></p>
+                            <button class="carousel__btn" type="button" data-prev aria-label="Previous photo of the Sourdough Suite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                            <button class="carousel__btn" type="button" data-next aria-label="Next photo of the Sourdough Suite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                </div>
                 <div class="apt__body">
-                    <h3 id="suite-title">The Sourdough Suite</h3>
-                    <p class="apt__tagline">The whole floor, for families and groups.</p>
-                    <p>80&nbsp;m² of bright, open living space with two bedrooms, a large dining room, a living area and two private balconies for the fresh Ohrid air.</p>
-                    <dl class="facts">
-                        <div><dt>Size</dt><dd>80&nbsp;m², full floor</dd></div>
-                        <div><dt>Sleeps</dt><dd>6 comfortably, 8 max</dd></div>
-                        <div><dt>Bedrooms</dt><dd>2, plus dining and living room</dd></div>
-                        <div><dt>Outdoors</dt><dd>2 private balconies</dd></div>
+                    <h3 id="suite-title" data-word-reveal>The Sourdough Suite</h3>
+                    <p class="apt__tagline reveal animate-on-scroll" style="--d: .2s">The whole floor, for families and groups.</p>
+                    <p class="reveal animate-on-scroll" style="--d: .3s">80&nbsp;m² of bright, open living space with two bedrooms, a large dining room, a living area and two private balconies for the fresh Ohrid air.</p>
+                    <dl class="facts animate-on-scroll" data-facts>
+                        <div style="--i: 0"><dt>Size</dt><dd>80&nbsp;m², full floor</dd></div>
+                        <div style="--i: 1"><dt>Sleeps</dt><dd>6 comfortably, 8 max</dd></div>
+                        <div style="--i: 2"><dt>Bedrooms</dt><dd>2, plus dining and living room</dd></div>
+                        <div style="--i: 3"><dt>Outdoors</dt><dd>2 private balconies</dd></div>
                     </dl>
-                    <p class="amenities">Fully equipped kitchen, modern bathroom, high-speed Wi&#8209;Fi, TV, free private parking.</p>
-                    <div class="actions">
+                    <p class="amenities reveal animate-on-scroll">Fully equipped kitchen, modern bathroom, high-speed Wi&#8209;Fi, TV, free private parking.</p>
+                    <div class="apt__actions reveal animate-on-scroll" style="--d: .08s">
                         <a class="btn btn--primary" href="#reserve" data-apartment="suite">Request this apartment</a>
-                        <button class="btn btn--ghost" type="button" data-open-set="suite">See photos</button>
                     </div>
                 </div>
             </article>
 
+            <!-- No Additives Studio -->
             <article class="apt apt--flip" id="no-additives-studio" aria-labelledby="studio-title">
-                <button class="apt__media" type="button" data-open-set="studio" aria-label="Open photos of the No Additives Studio">
-                    <img src="noAdditivePhotos/IMG_4078.jpeg" alt="" loading="lazy" width="1200" height="900">
-                    <span class="apt__count">See 4 photos</span>
-                </button>
+                <div class="apt__gallery">
+                    <div class="carousel carousel--studio reveal-unveil animate-on-scroll" data-carousel>
+                        <ul class="carousel__track" tabindex="0" aria-label="Photos of the No Additives Studio, scroll sideways" data-track>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-bedroom-1920.jpg" data-caption="Bedroom"><img src="photos/studio-bedroom-640.jpg" srcset="photos/studio-bedroom-640.jpg 640w, photos/studio-bedroom-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="No Additives Studio bedroom" width="640" height="427" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-dining-1920.jpg" data-caption="Dining table"><img src="photos/studio-dining-640.jpg" srcset="photos/studio-dining-640.jpg 640w, photos/studio-dining-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="No Additives Studio dining table" width="640" height="427" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-kitchen-1920.jpg" data-caption="Kitchen"><img src="photos/studio-kitchen-640.jpg" srcset="photos/studio-kitchen-640.jpg 640w, photos/studio-kitchen-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="No Additives Studio kitchen" width="640" height="427" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-bathroom-1920.jpg" data-caption="Bathroom"><img src="photos/studio-bathroom-640.jpg" srcset="photos/studio-bathroom-640.jpg 640w, photos/studio-bathroom-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="No Additives Studio bathroom" width="640" height="427" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-yard-1280.jpg" data-caption="Private yard"><img class="is-portrait" src="photos/studio-yard-640.jpg" srcset="photos/studio-yard-640.jpg 640w, photos/studio-yard-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="No Additives Studio private yard" width="640" height="853" loading="lazy" decoding="async"></button></li>
+                            <li class="carousel__slide"><button class="carousel__open" type="button" data-set="studio" data-full="photos/studio-towels-1920.jpg" data-caption="Fresh towels"><img src="photos/studio-towels-640.jpg" srcset="photos/studio-towels-640.jpg 640w, photos/studio-towels-1280.jpg 1280w" sizes="(min-width: 64rem) 40rem, 86vw" alt="Fresh towels on the bed in the No Additives Studio" width="640" height="427" loading="lazy" decoding="async"></button></li>
+                        </ul>
+                        <div class="carousel__progress" aria-hidden="true"><span data-bar></span></div>
+                        <div class="carousel__bar">
+                            <p class="carousel__status"><span class="carousel__count"><span data-current>1</span> / 6</span> <span class="carousel__caption" data-caption>Bedroom</span></p>
+                            <button class="carousel__btn" type="button" data-prev aria-label="Previous photo of the No Additives Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                            <button class="carousel__btn" type="button" data-next aria-label="Next photo of the No Additives Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                </div>
                 <div class="apt__body">
-                    <h3 id="studio-title">No Additives Studio</h3>
-                    <p class="apt__tagline">Everything you need, nothing you don’t.</p>
-                    <p>A clean, minimalist studio built for quiet: one bedroom, a fully equipped kitchen and living area, and a private yard that is yours alone.</p>
-                    <dl class="facts">
-                        <div><dt>Layout</dt><dd>1 bedroom, kitchen, living area</dd></div>
-                        <div><dt>Sleeps</dt><dd>Up to 3</dd></div>
-                        <div><dt>Outdoors</dt><dd>Private yard</dd></div>
-                        <div><dt>Climate</dt><dd>Fully air-conditioned</dd></div>
+                    <h3 id="studio-title" data-word-reveal>No Additives Studio</h3>
+                    <p class="apt__tagline reveal animate-on-scroll" style="--d: .2s">Everything you need, nothing you don’t.</p>
+                    <p class="reveal animate-on-scroll" style="--d: .3s">A clean, minimalist studio built for quiet: one bedroom, a fully equipped kitchen and living area, and a private yard that is yours alone.</p>
+                    <dl class="facts animate-on-scroll" data-facts>
+                        <div style="--i: 0"><dt>Layout</dt><dd>1 bedroom, kitchen, living area</dd></div>
+                        <div style="--i: 1"><dt>Sleeps</dt><dd>Up to 3</dd></div>
+                        <div style="--i: 2"><dt>Outdoors</dt><dd>Private yard</dd></div>
+                        <div style="--i: 3"><dt>Climate</dt><dd>Fully air-conditioned</dd></div>
                     </dl>
-                    <p class="amenities">Fully equipped kitchen, bathroom, high-speed Wi&#8209;Fi, free private parking.</p>
-                    <div class="actions">
+                    <p class="amenities reveal animate-on-scroll">Fully equipped kitchen, bathroom, high-speed Wi&#8209;Fi, free private parking.</p>
+                    <div class="apt__actions reveal animate-on-scroll" style="--d: .08s">
                         <a class="btn btn--primary" href="#reserve" data-apartment="studio">Request this apartment</a>
-                        <button class="btn btn--ghost" type="button" data-open-set="studio">See photos</button>
                     </div>
                 </div>
             </article>
         </div>
     </section>
 
-    <!-- BAKERY -->
-    <section class="bakery" id="bakery" aria-labelledby="bakery-title">
-        <div class="container bakery__inner">
-            <h2 id="bakery-title">Fresh sourdough, baked in the same building.</h2>
-            <div class="bakery__text">
-                <p>Foodjoy Apartments are part of Foodjoy, an artisan sourdough bakery in the same building. During your stay you can enjoy its freshly baked sourdough specialties, a few steps from your door.</p>
-                <a class="link-light" href="https://www.instagram.com/foodjoy_ves/" rel="noopener">See what’s baking on Instagram, @foodjoy_ves</a>
+    <!-- BAKERY + BUILDING -->
+    <section class="section bakery" id="bakery" aria-labelledby="bakery-title">
+        <div class="container bakery__grid">
+            <div class="bakery__copy">
+                <div class="bakery__stamp-wrap" data-parallax="stamp">
+                    <img class="bakery__stamp animate-on-scroll" src="icons/logo-flour.png" alt="Foodjoy artisan sourdough logo" width="320" height="320" loading="lazy" decoding="async">
+                </div>
+                <h2 id="bakery-title" data-word-reveal>Fresh sourdough, baked in the same building.</h2>
+                <p class="reveal animate-on-scroll" style="--d: .2s">Foodjoy Apartments are part of Foodjoy, an artisan sourdough bakery in the same building. During your stay you can enjoy its freshly baked sourdough specialties, a few steps from your door.</p>
+                <a class="link-light reveal animate-on-scroll" style="--d: .3s" href="https://www.instagram.com/foodjoy_ves/" rel="noopener">See what’s baking on Instagram, @foodjoy_ves
+                    <svg class="link-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+                </a>
+            </div>
+            <figure class="bakery__photo">
+                <button class="bakery__frame reveal-unveil animate-on-scroll" type="button" data-set="building" data-full="photos/building-garden-parking-1125.jpg" data-caption="Free private parking">
+                    <img src="photos/building-garden-parking-640.jpg" srcset="photos/building-garden-parking-640.jpg 640w, photos/building-garden-parking-1125.jpg 1125w" sizes="(min-width: 64rem) 34rem, 100vw" alt="Garden path from the building to the free private parking" width="640" height="853" loading="lazy" decoding="async" data-parallax="photo">
+                </button>
+                <figcaption class="reveal animate-on-scroll" style="--d: .3s">Free private parking, through the garden</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section location" id="location" aria-labelledby="where-title">
+        <div class="container location__grid">
+            <div class="location__copy">
+                <h2 id="where-title" data-word-reveal>Where we are</h2>
+                <p class="reveal animate-on-scroll" style="--d: .2s">A quiet area, 700 m from Ohrid city centre and 1.3 km from the lake.</p>
+            </div>
+            <div class="map-frame reveal-unveil animate-on-scroll">
+                <iframe title="Map showing Foodjoy Apartments in Ohrid" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187.8366747281134!2d20.800198342650756!3d41.12608145223456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1350dd0029635473%3A0x5c41548fe82dff78!2sfoodjoy_ves!5e0!3m2!1sen!2smk!4v1771628207002!5m2!1sen!2smk" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
             </div>
         </div>
     </section>
 
-    <!-- PHOTOS -->
-    <section class="section" id="photos" aria-labelledby="photos-title">
-        <div class="container">
-            <header class="section__head section__head--row">
-                <h2 id="photos-title">Photos</h2>
-                <div class="filters" role="group" aria-label="Show photos of">
-                    <button type="button" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" data-filter="suite" aria-pressed="false">Sourdough Suite</button>
-                    <button type="button" data-filter="studio" aria-pressed="false">No Additives Studio</button>
-                    <button type="button" data-filter="building" aria-pressed="false">Building</button>
-                </div>
-            </header>
+    <!-- RESERVE -->
+    <section class="section reserve" id="reserve" aria-labelledby="reserve-title">
+        <div class="container reserve__grid">
+            <div class="reserve__intro">
+                <h2 id="reserve-title" data-word-reveal>Request a reservation</h2>
+                <p class="reveal animate-on-scroll" style="--d: .2s">Tell us your dates and we’ll email you to confirm availability. This is a request, not a booking, so nothing is charged.</p>
+            </div>
 
-            <ul class="gallery">
-                <li class="gallery__item" data-set="suite">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6182.jpeg" alt="Sourdough Suite living room" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Sourdough Suite: living room</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="suite">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6169.jpeg" alt="Sourdough Suite main bedroom" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Sourdough Suite: main bedroom</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="suite">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6172.jpeg" alt="Sourdough Suite second bedroom" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Sourdough Suite: second bedroom</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="suite">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6176.jpeg" alt="Sourdough Suite bathroom" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Sourdough Suite: bathroom</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="studio">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="noAdditivePhotos/IMG_4078.jpeg" alt="No Additives Studio bedroom" loading="lazy" width="800" height="600"></button>
-                        <figcaption>No Additives Studio: bedroom</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="studio">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="noAdditivePhotos/IMG_4092.jpeg" alt="No Additives Studio kitchen" loading="lazy" width="800" height="600"></button>
-                        <figcaption>No Additives Studio: kitchen</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="studio">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="noAdditivePhotos/IMG_4095.jpeg" alt="No Additives Studio bathroom" loading="lazy" width="800" height="600"></button>
-                        <figcaption>No Additives Studio: bathroom</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="studio">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="noAdditivePhotos/IMG_8440.jpeg" alt="No Additives Studio private yard" loading="lazy" width="800" height="600"></button>
-                        <figcaption>No Additives Studio: private yard</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="building">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6186.jpeg" alt="Building entrance" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Building: entrance</figcaption>
-                    </figure>
-                </li>
-                <li class="gallery__item" data-set="building">
-                    <figure>
-                        <button type="button" class="gallery__open"><img src="apartment_photos/IMG_6188.jpeg" alt="Free private parking at the building" loading="lazy" width="800" height="600"></button>
-                        <figcaption>Building: free private parking</figcaption>
-                    </figure>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- RESERVE + LOCATION -->
-    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
-        <div class="container reserve__inner">
-            <aside class="reserve__map" aria-labelledby="where-title" id="location">
-                <h2 id="where-title" class="reserve__where">Where we are</h2>
-                <p>A quiet area, 700 m from Ohrid city centre and 1 km from the lake.</p>
-                <div class="map-frame">
-                    <iframe title="Map showing Foodjoy Apartments in Ohrid" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187.8366747281134!2d20.800198342650756!3d41.12608145223456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1350dd0029635473%3A0x5c41548fe82dff78!2sfoodjoy_ves!5e0!3m2!1sen!2smk!4v1771628207002!5m2!1sen!2smk" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-                </div>
-                <ul class="contact-list">
-                </ul>
-            </aside>
-            <div class="reserve__form">
-                <h2 id="reserve-title">Request a reservation</h2>
-                <p class="reserve__intro">Tell us your dates and we’ll email you to confirm availability. This is a request, not a booking, so nothing is charged.</p>
-
+            <div class="form-card reveal animate-on-scroll" style="--d: .1s">
                 <form id="booking-form" action="https://formspree.io/f/mreyllgr" method="post" novalidate>
                     <input type="hidden" name="_subject" value="New reservation request, Foodjoy Apartments">
                     <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -262,11 +278,11 @@
                     <div class="field-row">
                         <div class="field">
                             <label for="email">Email</label>
-                            <input id="email" name="email" type="email" autocomplete="email" required>
+                            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" required>
                         </div>
                         <div class="field">
-                            <label for="phone">Phone or WhatsApp <span class="optional">(optional)</span></label>
-                            <input id="phone" name="phone" type="tel" autocomplete="tel">
+                            <label for="phone">Phone or WhatsApp</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
                         </div>
                     </div>
 
@@ -295,38 +311,44 @@
                             <input id="checkout" name="checkout" type="date" required>
                         </div>
                     </div>
+                    <p class="nights" data-nights aria-live="polite"></p>
 
                     <div class="field">
                         <label for="message">Questions or requests <span class="optional">(optional)</span></label>
                         <textarea id="message" name="message" rows="4"></textarea>
                     </div>
 
-                    <button type="submit" class="btn btn--primary btn--block">Send request</button>
+                    <button type="submit" class="btn btn--primary btn--block btn--submit">
+                        <span class="btn__spinner" aria-hidden="true"></span>
+                        <span class="btn__label">Send request</span>
+                    </button>
                     <p class="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
-
         </div>
     </section>
 
 </main>
 
-<footer class="site-footer">
-    <div class="container site-footer__inner">
-        <p class="site-footer__brand">Foodjoy Apartments, Ohrid</p>
-        <p class="site-footer__credit">Developed by <a href="https://mk.linkedin.com/in/darko-milenkoski-25081a27b" rel="noopener">Darko Milenkoski</a></p>
+<footer class="footer">
+    <div class="container footer__inner reveal animate-on-scroll">
+        <p class="footer__brand"><img src="icons/logo-rye.png" alt="" width="32" height="32" loading="lazy"> Foodjoy Apartments, Ohrid</p>
+        <p class="footer__credit">Developed by <a href="https://mk.linkedin.com/in/darko-milenkoski-25081a27b" rel="noopener">Darko Milenkoski</a></p>
     </div>
 </footer>
 
 <!-- Sticky booking bar on small screens -->
-<div class="mobile-cta" data-mobile-cta>
-    <a class="btn btn--primary btn--block" href="#reserve">Check availability</a>
+<div class="mobile-cta is-hidden" data-mobile-cta>
+    <a class="btn btn--primary btn--block" href="#reserve">Request dates</a>
 </div>
 
 <!-- Photo viewer -->
 <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <div class="lightbox__scrim" aria-hidden="true"></div>
     <figure class="lightbox__figure">
-        <img class="lightbox__img" src="" alt="">
+        <div class="lightbox__stage">
+            <img class="lightbox__img" src="" alt="" draggable="false">
+        </div>
         <figcaption class="lightbox__caption"><span data-lb-caption></span> <span class="lightbox__count" data-lb-count></span></figcaption>
     </figure>
     <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="Close photo viewer">
